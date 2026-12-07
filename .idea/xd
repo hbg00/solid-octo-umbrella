@@ -16,9 +16,3 @@ private static boolean isPalindrom(String string) {
     StringBuilder sb = new StringBuilder(string);
     return string.
 }
-
-
-@GetMapping("{id}")
-public ResponseEntity<AgentDto> getAgentById(@PathVariable int id){
-    return ResponseEntity.ok(AgentDto.toDto(agentService.geAgentById(id)));
-}
