@@ -12,3 +12,26 @@ dup dupa dupa dupa dupa
 ** 8****
 &&&&&&&&&&&&&&&&&&&&&&&&&&
 ra
+
+
+public static boolean isPrime(int number){
+    if(number < 2) {
+        return false;
+    }
+
+    if(int i = 2; i <= Math.sqrt(number); i++) {
+        if(number % i == 0) {
+            return false;
+        }
+    }
+
+    return true;
+}
+
+private static boolean isPalindrom(String string) {
+    StringBuilder sb = new StringBuilder(string);
+    return string.
+}
+
+
+ddsdsds
