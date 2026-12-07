@@ -1,17 +1,18 @@
+public static boolean isPrime(int number){
+    if(number < 2) {
+        return false;
+    }
 
+    if(int i = 2; i <= Math.sqrt(number); i++) {
+        if(number % i == 0) {
+            return false;
+        }
+    }
 
+    return true;
+}
 
-** 8****
-&&&&&&&&&&&&&&&&&&&&&&&&&&
-ra
-
-
-
-
-
-
-
-
-
-asdfasdfasf
-adsf asd
+private static boolean isPalindrom(String string) {
+    StringBuilder sb = new StringBuilder(string);
+    return string.
+}
