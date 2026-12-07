@@ -1,4 +1,3 @@
-
 public static boolean isPrime(int number){
     if(number < 2) {
         return false;
